@@ -15,9 +15,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "13B07F861A680F5B00A75B9A"
-               BuildableName = "dapurIbuMumunApp.app"
-               BlueprintName = "dapurIbuMumunApp"
-               ReferencedContainer = "container:dapurIbuMumunApp.xcodeproj">
+               BuildableName = "circleCommitMartApp.app"
+               BlueprintName = "circleCommitMartApp"
+               ReferencedContainer = "container:circleCommitMartApp.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -33,9 +33,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "00E356ED1AD99517003FC87E"
-               BuildableName = "dapurIbuMumunAppTests.xctest"
-               BlueprintName = "dapurIbuMumunAppTests"
-               ReferencedContainer = "container:dapurIbuMumunApp.xcodeproj">
+               BuildableName = "circleCommitMartAppTests.xctest"
+               BlueprintName = "circleCommitMartAppTests"
+               ReferencedContainer = "container:circleCommitMartApp.xcodeproj">
             </BuildableReference>
          </TestableReference>
       </Testables>
@@ -55,9 +55,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "13B07F861A680F5B00A75B9A"
-            BuildableName = "dapurIbuMumunApp.app"
-            BlueprintName = "dapurIbuMumunApp"
-            ReferencedContainer = "container:dapurIbuMumunApp.xcodeproj">
+            BuildableName = "circleCommitMartApp.app"
+            BlueprintName = "circleCommitMartApp"
+            ReferencedContainer = "container:circleCommitMartApp.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </LaunchAction>
@@ -72,9 +72,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "13B07F861A680F5B00A75B9A"
-            BuildableName = "dapurIbuMumunApp.app"
-            BlueprintName = "dapurIbuMumunApp"
-            ReferencedContainer = "container:dapurIbuMumunApp.xcodeproj">
+            BuildableName = "circleCommitMartApp.app"
+            BlueprintName = "circleCommitMartApp"
+            ReferencedContainer = "container:circleCommitMartApp.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>

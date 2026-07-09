@@ -1,4 +1,4 @@
-package com.dapuribumumunapp
+package com.circleCommitMartApp
 
 import android.app.Application
 import com.facebook.react.PackageList
