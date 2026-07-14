@@ -45,11 +45,3 @@ Aplikasi ini terhubung ke [Circle Commit Backend API](#) sebagai sumber data (pr
 ## 📄 Lisensi
 
 Proyek ini dilisensikan di bawah [MIT License](LICENSE).
-
----
-
-<div align="center">
-
-Dibuat dengan 📱 oleh **Circle Commit Team**
-
-</div>
